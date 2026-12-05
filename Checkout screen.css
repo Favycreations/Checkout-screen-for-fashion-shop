@@ -1,0 +1,76 @@
+
+
+
+*{box-sizing: border-box;
+margin: 0px;
+padding: 0px;
+margin-left: 0px;
+}
+:root{
+    --small-card-details-width:  242px;
+    --small-card-details-height: 41px ;
+    --large-input-space-width: 100%;
+    --large-input-space-height: 41px;
+    --section-headings:  "Cabin", sans-serif;
+    --section-headings-size: 28px;
+    --section-headings-font-weight: 500
+}
+
+p{font-family: "Inter", sans-serif;}
+
+input{border-radius: 10px;
+padding-left: 10px;
+padding-right: 10px;
+margin-top: 15px;}
+
+.Checkout-items {
+    background-color: #F9F0EB;
+    width: 593px;
+    height: 753px;
+    padding-left: 50px;
+    padding-right: 57px;
+    border-radius: 10px;
+    margin-right: 118px;
+    margin-top: 131px;
+    margin-bottom: 46px;
+}
+
+.submit-button {
+    width: 487px;
+    height: 42.45px;
+    border-radius: 10px;
+    background-color: black;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    margin-left: 22px;
+    margin-top: 20px;
+
+}
+
+.small-inputs{ display: grid;
+grid-template-columns: 1fr 1fr;
+column-gap: 45px;
+justify-content: space-between; 
+row-gap: 45px;
+margin-top: 45px;}
+
+form{width: 529px;
+     height: 846.45px;
+     margin-top: 131px;
+     margin-bottom: 46px;
+}
+
+.small-payment-options{
+  display: grid;
+grid-template-columns: 1fr 1fr;
+column-gap: 25px;
+width: 529px;
+row-gap: 20px;  
+margin-top: 55px;
+}
+
+@media (max-width: 600px) {
+    main{ flex-wrap: wrap;}
+}
